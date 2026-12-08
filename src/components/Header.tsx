@@ -47,6 +47,22 @@ export const Header: React.FC = () => {
           >
             About / Data sources
           </Link>
+          {user && role === 'admin' && (
+            <>
+              <Link
+                to="/admin/users"
+                className="text-sm font-medium text-[#334155] hover:text-[#0F4C5C] transition-colors"
+              >
+                Manage Users
+              </Link>
+              <Link
+                to="/admin/sources"
+                className="text-sm font-medium text-[#334155] hover:text-[#0F4C5C] transition-colors"
+              >
+                Manage Data Sources
+              </Link>
+            </>
+          )}
         </nav>
       </div>
       <div>
